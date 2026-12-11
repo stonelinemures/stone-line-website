@@ -5,7 +5,7 @@ date: 2026-09-24
 image: /img/blog/piatra-naturala-vs-gresie-vs-cuart.webp
 category: Materiale
 seoTitle: "Piatră naturală vs gresie vs cuarț: diferențe"
-related: [blaturi-bucatarie-piatra-naturala, granit-ghid-complet, cat-costa-piatra-naturala-2026]
+related: [blaturi-bucatarie-piatra-naturala, granit-ghid-complet, cat-costa-piatra-naturala-2026, curatare-fatada-travertin-alpinism-utilitar]
 materials: [granit]
 services: [consultanta]
 ---

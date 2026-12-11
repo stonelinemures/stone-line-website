@@ -5,7 +5,7 @@ date: 2026-10-29
 image: /img/blog/marcaj-ce-declaratie-performanta-piatra-naturala.webp
 category: Ghiduri tehnice
 seoTitle: "Marcaj CE și declarație de performanță la piatră"
-related: [fisa-tehnica-piatra-naturala-cum-o-citesti, cum-alegi-piatra-naturala-checklist, montaj-piatra-naturala]
+related: [fisa-tehnica-piatra-naturala-cum-o-citesti, cum-alegi-piatra-naturala-checklist, montaj-piatra-naturala, cnc-vs-waterjet-piatra-naturala]
 materials: []
 services: [consultanta]
 ---

@@ -77,4 +77,4 @@ Fotografia lastrei din care se face piesa, înainte de producție.
 
 ---
 
-Alegerea între standard și personalizat depinde de forma și de finisajul piesei. Trimite-ne planul sau fotografiile pe [WhatsApp](https://wa.me/40365402379) sau cere o [consultanță gratuită](/consultanta), iar îți spunem în ce categorie cade piesa ta.
+Alegerea între standard și personalizat depinde de forma și de finisajul piesei. Trimite-ne planul sau fotografiile pe [WhatsApp](https://wa.me/40365402379) sau cere o [consultanță gratuită](/consultanta), și îți spunem în ce categorie cade piesa ta.

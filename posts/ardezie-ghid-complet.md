@@ -5,7 +5,7 @@ date: 2026-10-22
 image: /img/blog/ardezie-ghid-complet.webp
 category: Materiale
 seoTitle: "Ardezie: ghid complet, utilizări și întreținere"
-related: [fatade-piatra-naturala, piatra-naturala-exterior-romania, placare-semineu-piatra-naturala]
+related: [fatade-piatra-naturala, piatra-naturala-exterior-romania, placare-semineu-piatra-naturala, balustrade-piatra-naturala-pe-comanda]
 materials: [ardezie]
 services: [montaj]
 ---

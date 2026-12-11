@@ -5,7 +5,7 @@ date: 2026-09-01
 image: /img/blog/marmura-vs-granit-travertin-andezit-comparatie-2026.webp
 category: Materiale
 seoTitle: "Marmură vs granit vs travertin vs andezit | Stone Line"
-related: [granit-ghid-complet, marmura-ghid-complet, travertin-ghid-complet]
+related: [granit-ghid-complet, marmura-ghid-complet, travertin-ghid-complet, banca-sculptata-piatra-naturala-cnc-manual]
 materials: [marmura, granit, travertin, andezit]
 services: [consultanta]
 ---
