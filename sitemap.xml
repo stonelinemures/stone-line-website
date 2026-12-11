@@ -363,7 +363,7 @@
   </url>
   <url>
     <loc>https://stone-line.ro/blog/ardezie-ghid-complet/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/ardezie-ghid-complet/" />
@@ -443,7 +443,7 @@
   </url>
   <url>
     <loc>https://stone-line.ro/blog/marmura-vs-granit-travertin-andezit-comparatie-2026/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/marmura-vs-granit-travertin-andezit-comparatie-2026/" />
@@ -483,7 +483,7 @@
   </url>
   <url>
     <loc>https://stone-line.ro/blog/piatra-naturala-vs-gresie-vs-cuart/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/piatra-naturala-vs-gresie-vs-cuart/" />
@@ -563,7 +563,7 @@
   </url>
   <url>
     <loc>https://stone-line.ro/blog/marcaj-ce-declaratie-performanta-piatra-naturala/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/marcaj-ce-declaratie-performanta-piatra-naturala/" />
@@ -752,5 +752,45 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/banca-nisa-cadita-dus-piatra-naturala/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stone-line.ro/blog/banca-nisa-cadita-dus-piatra-naturala/" />
+  </url>
+  <url>
+    <loc>https://stone-line.ro/blog/banca-sculptata-piatra-naturala-cnc-manual/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/banca-sculptata-piatra-naturala-cnc-manual/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stone-line.ro/blog/banca-sculptata-piatra-naturala-cnc-manual/" />
+  </url>
+  <url>
+    <loc>https://stone-line.ro/blog/set-gradina-banci-masa-piatra-naturala/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/set-gradina-banci-masa-piatra-naturala/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stone-line.ro/blog/set-gradina-banci-masa-piatra-naturala/" />
+  </url>
+  <url>
+    <loc>https://stone-line.ro/blog/balustrade-piatra-naturala-pe-comanda/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/balustrade-piatra-naturala-pe-comanda/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stone-line.ro/blog/balustrade-piatra-naturala-pe-comanda/" />
+  </url>
+  <url>
+    <loc>https://stone-line.ro/blog/curatare-fatada-travertin-alpinism-utilitar/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/curatare-fatada-travertin-alpinism-utilitar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stone-line.ro/blog/curatare-fatada-travertin-alpinism-utilitar/" />
+  </url>
+  <url>
+    <loc>https://stone-line.ro/blog/cnc-vs-waterjet-piatra-naturala/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://stone-line.ro/blog/cnc-vs-waterjet-piatra-naturala/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stone-line.ro/blog/cnc-vs-waterjet-piatra-naturala/" />
   </url>
 </urlset>
